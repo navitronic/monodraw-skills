@@ -1,0 +1,7 @@
+┌───────────────┐            ┏━━━━━━━━━━━━━━━━━┓            ┌───────────────┐
+│CUSTOMER       │            ┃ORDER            ┃            │ORDER LINE     │
+│               │  places    ┃                 ┃ includes   │               │
+│PK id          │|──────────*┃PK id            ┃|──────────*│PK id          │
+│   email       │            ┃FK customer_id   ┃            │FK order_id    │
+│               │            ┃   placed_at     ┃            │   quantity    │
+└───────────────┘            ┗━━━━━━━━━━━━━━━━━┛            └───────────────┘

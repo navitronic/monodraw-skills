@@ -1,0 +1,1014 @@
+{
+  "header": {
+    "v": 5
+  },
+  "object_list": [
+    {
+      "background_enabled": false,
+      "border_tixels": "35004078-5619-510E-B223-3750485CF085",
+      "content_tixels": "789DDF17-2015-581C-AF94-13248D946F52",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "F0EEE245-160C-58DA-A4B1-06967EF5B393",
+      "frame_corner": 1,
+      "frame_size": "45,1",
+      "model_text": "C2FB4087-B700-5B78-B7B9-C242277B5067",
+      "name": "help",
+      "name_edited": true,
+      "object_id": "0272BA48-3225-5DFC-9F1F-81E69062D214",
+      "position_refs": [
+        "F0EEE245-160C-58DA-A4B1-06967EF5B393",
+        "47438991-3BFE-5976-BCA0-72EC2A91DF6B",
+        "EDE518C7-2EB7-5DC7-8028-C993A6C0531D",
+        "77BA2987-41C2-5F8C-96A5-023E82B09570",
+        "80D584FE-905D-5542-8391-58D9D442DFC6"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "02768EED-C34C-5311-A034-62DFA81AB173",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "02981CD0-8C95-5983-A9EA-B8A4B5BE7BAC",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "0473B4A4-6139-5ACB-BDA6-C7FE9B6139FC",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "0AF27BFC-FB1E-5A9D-BA0E-4B3869421650",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "0BC78075-B01A-5F07-A208-0A148741258E",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "10C60DD8-D902-5194-ACB8-22D549C7F415",
+      "point": "4,8",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "14A43047-4641-5B0B-9CE0-BD39F1ED22C4",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "163585FE-F398-5ECD-B8A8-0478FC7862D6",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "alphabet": 1,
+      "canvas_refs": [
+        "AEAA2EA1-544F-585F-9543-0091F30A26FC"
+      ],
+      "object_id": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "shape_seq_numbers": {
+        "1": 3,
+        "4": 10,
+        "6": 1,
+        "8": 2
+      },
+      "type_id": 0
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "F1DD1009-32D5-54F7-9669-B89E494EEFCE",
+      "content_tixels": "CA39FC4C-1B69-54B8-BFFC-779F6ACC2659",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "B481B858-3440-55E6-82B2-3F7AA0DA379C",
+      "frame_corner": 1,
+      "frame_size": "36,5",
+      "model_text": "AE2748CB-E39D-5DD0-8EB6-E2B4D5F011D9",
+      "name": "log",
+      "name_edited": true,
+      "object_id": "1B658B64-1F16-5E10-8951-6D626ED6DBD0",
+      "position_refs": [
+        "B481B858-3440-55E6-82B2-3F7AA0DA379C",
+        "6057266E-1AD5-58ED-B1DD-837693667DC8",
+        "B2122043-AC23-558D-A44E-6A90DA31585E",
+        "286EA84A-68E9-5BC5-9284-0AE3E9512867",
+        "CE73CA27-EAA4-5FC0-B3DE-84B1460F1BCA"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "name": "Job detail",
+      "object_id": "1D917700-BECF-5146-97B2-19ABB2049F06",
+      "shape_type": 8,
+      "subshape_refs": [
+        "1B658B64-1F16-5E10-8951-6D626ED6DBD0",
+        "D6C2E310-34A4-503D-9C53-5A99322B9D12",
+        "8DEE5FA6-126F-54A4-AA82-C33C91D139A1"
+      ],
+      "type_id": 3
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "1E7CC570-A79F-5F33-B656-20E563B45E5F",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "1E80774F-EDDC-5846-9881-8D029B9E5F3C",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "1EF1865D-174E-5BD5-87F8-1F223768E462",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "219E214A-4D09-57D3-A851-DC9C1D30059A",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "21E083C3-D478-5F0F-BC99-A11DF4BA8524",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "27162FA6-8DB4-574E-BC8C-BDA43E2B872D",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "286EA84A-68E9-5BC5-9284-0AE3E9512867",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "2C3A1025-1432-519A-BD2F-5B056509526B",
+      "point": "4,9",
+      "type_id": 11
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "4D4D26B6-4663-56F0-A43C-7946FCD0DA5E",
+      "content_tixels": "219E214A-4D09-57D3-A851-DC9C1D30059A",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "5F4057A4-066E-5C20-AF97-B73E97C4BDBD",
+      "frame_corner": 1,
+      "frame_size": "7,1",
+      "model_text": "80142729-53A0-564D-962E-95E628658276",
+      "name": "exit",
+      "name_edited": true,
+      "object_id": "2C822D08-5AA6-59CB-9B6E-33CE0D84269B",
+      "position_refs": [
+        "5F4057A4-066E-5C20-AF97-B73E97C4BDBD",
+        "7CF7C17F-1C62-531B-BA87-730E0BED83AC",
+        "EB6B9DBB-F2B4-58BC-B71E-FC34290541DE",
+        "C4494819-D81E-5F2F-A3D9-A1E52714020B",
+        "E9084815-92E0-562D-AD72-10742A9E7597"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "30D8FE85-ADF9-577E-AF08-BE755B462EE5",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "border_tixels": "A88B9A4C-B02E-508A-B53C-BC35EE5B4B68",
+      "content_tixels": "798B3CAA-5082-59CF-B132-9168E771B27A",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "3E4D8D22-C25B-50C1-83DC-10E40E949E48",
+      "frame_corner": 1,
+      "frame_size": "22,13",
+      "model_text": "84D55FC0-B089-581C-8F55-0050688B532E",
+      "name": "runlist",
+      "name_edited": true,
+      "object_id": "31A5AB67-AE0D-5681-A730-FABCDADEB460",
+      "position_refs": [
+        "3E4D8D22-C25B-50C1-83DC-10E40E949E48",
+        "6FE8D7E8-7A6F-5C1E-9A81-248C689725E0",
+        "A9C55CD5-9122-5615-A717-4DE0AD97AE80",
+        "DD471DFC-3DF5-57E4-8DEB-A9D6E5DCF1A6",
+        "B2BA5F40-6FD5-5349-8B49-F566C525EF3D"
+      ],
+      "rectangular_border": 4,
+      "shape_type": 1,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "335E584E-6156-5BB7-95CD-66532161193D",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "35004078-5619-510E-B223-3750485CF085",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "357B3A1B-AE03-54CC-9404-F69B27DDC55F",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "37B1A8FE-53D7-53EB-8404-9B527648E2F0",
+      "position": 0,
+      "text": "elapsed     01:42",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "38021988-D3BC-5812-8444-DE3D33755319",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "41FDED03-F8AB-55A2-950D-E90CA04F6F2D",
+      "content_tixels": "4433AECB-BED9-56D9-BEEF-88398F11A676",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "2C3A1025-1432-519A-BD2F-5B056509526B",
+      "frame_corner": 1,
+      "frame_size": "17,1",
+      "model_text": "A7EDBDE7-5E7C-599B-8560-AAF10756D7BA",
+      "name": "next",
+      "name_edited": true,
+      "object_id": "3BC9F452-22A1-520A-9701-49F1B7CBF305",
+      "position_refs": [
+        "2C3A1025-1432-519A-BD2F-5B056509526B",
+        "D3CE992B-9333-533A-843E-0429AE757AB3",
+        "0BC78075-B01A-5F07-A208-0A148741258E",
+        "868B17E9-43C6-50D2-8DE4-5E537D226A30",
+        "D2BEDE4A-F7F2-5F2C-8882-27E9861C1F76"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "3E4D8D22-C25B-50C1-83DC-10E40E949E48",
+      "point": "2,3",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "41FDED03-F8AB-55A2-950D-E90CA04F6F2D",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "4433AECB-BED9-56D9-BEEF-88398F11A676",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "46197B91-54A0-5A65-8315-69B6B5103AE3",
+      "position": 0,
+      "text": "main  ·  #184",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "46378EB0-7B39-5020-9724-76052ECD920E",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "47438991-3BFE-5976-BCA0-72EC2A91DF6B",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "48691DA6-10CE-5854-B59D-3DCA3E53413A",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "4D4D26B6-4663-56F0-A43C-7946FCD0DA5E",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "C0A704BC-DAA7-5C27-9B76-753728F93EBF",
+      "content_tixels": "A9D4C6A2-03C6-5B7D-919A-45934DF49C42",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "CA541592-51F5-54F4-BBD2-E2EE436BCF92",
+      "frame_corner": 1,
+      "frame_size": "13,1",
+      "model_text": "46197B91-54A0-5A65-8315-69B6B5103AE3",
+      "name": "branch",
+      "name_edited": true,
+      "object_id": "5216FC21-7C5E-5F43-889A-4B5A54140FF8",
+      "position_refs": [
+        "CA541592-51F5-54F4-BBD2-E2EE436BCF92",
+        "68128DE1-3526-50A8-9E8F-F672ABB52E75",
+        "EA4C09C1-5B83-5D31-955E-A730AA11A2D9",
+        "768E7190-5304-5AE4-BACD-4F5CB00166EB",
+        "0473B4A4-6139-5ACB-BDA6-C7FE9B6139FC"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "528A5865-4264-51B6-8FF3-E64AD2A9B58F",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "56CA8CF1-7C39-5273-A0B0-A184CB596F52",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "5D5D9BF6-6BF6-582C-9D96-C6078A71529B",
+      "point": "28,13",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "5F4057A4-066E-5C20-AF97-B73E97C4BDBD",
+      "point": "68,17",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "6057266E-1AD5-58ED-B1DD-837693667DC8",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "641C525F-B9E8-51B6-9511-D2454E05CCD3",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "alignment": 1,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "66F947E4-5936-5404-AD0E-2AC0C4D286F3",
+      "position": 0,
+      "text": "",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "68128DE1-3526-50A8-9E8F-F672ABB52E75",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "6D0DE23B-C5CD-5818-AE01-3BA95827E2FE",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "6E451C12-AEFA-5091-95DD-A4DE4BD33881",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "border_tixel_bl": "╰",
+      "border_tixel_br": "╯",
+      "border_tixel_tl": "╭",
+      "border_tixel_tr": "╮",
+      "border_tixels": "528A5865-4264-51B6-8FF3-E64AD2A9B58F",
+      "content_tixels": "E2D84AB7-F77A-5777-A402-DBC732AF1BE5",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "D23D7D93-F5B8-5BFA-A762-370F84818346",
+      "frame_corner": 1,
+      "frame_size": "78,20",
+      "model_text": "66F947E4-5936-5404-AD0E-2AC0C4D286F3",
+      "name": "frame",
+      "name_edited": true,
+      "object_id": "6E7ACF56-719F-5F4B-AACE-15710BCBA7A4",
+      "position_refs": [
+        "D23D7D93-F5B8-5BFA-A762-370F84818346",
+        "CAF70884-A58F-5408-8782-7AF3253F3836",
+        "C2E0ABF1-705C-5BFE-99F9-48A7B402667C",
+        "38021988-D3BC-5812-8444-DE3D33755319",
+        "14A43047-4641-5B0B-9CE0-BD39F1ED22C4"
+      ],
+      "rectangular_border": 4,
+      "shape_type": 1,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "6FE8D7E8-7A6F-5C1E-9A81-248C689725E0",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "739ACEC6-9CCB-5179-A30C-7C6FDAF56CC5",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "768E7190-5304-5AE4-BACD-4F5CB00166EB",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "77BA2987-41C2-5F8C-96A5-023E82B09570",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "789DDF17-2015-581C-AF94-13248D946F52",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "798B3CAA-5082-59CF-B132-9168E771B27A",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "7CF7C17F-1C62-531B-BA87-730E0BED83AC",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "80142729-53A0-564D-962E-95E628658276",
+      "position": 0,
+      "text": "q  quit",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "80D584FE-905D-5542-8391-58D9D442DFC6",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "name": "Jobs",
+      "object_id": "819C9BE3-0989-518C-B6F7-4E01FCB13DA5",
+      "shape_type": 8,
+      "subshape_refs": [
+        "89CB328A-44E8-5952-8184-E924D657808C",
+        "FB180D09-4BB5-58A5-98AD-8F3E9B745DCC",
+        "3BC9F452-22A1-520A-9701-49F1B7CBF305",
+        "9C02D7B4-ED74-5846-A3F1-66123BB20048",
+        "31A5AB67-AE0D-5681-A730-FABCDADEB460"
+      ],
+      "type_id": 3
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "81D46409-48FC-5BC9-B693-0355CF500200",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "alignment": 1,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "84D55FC0-B089-581C-8F55-0050688B532E",
+      "position": 0,
+      "text": "Jobs (4)",
+      "type_id": 27
+    },
+    {
+      "alignment": 0,
+      "color": 4285037337,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "85EC3441-28F0-5FBC-88C5-5F4271782E40",
+      "position": 0,
+      "text": "> package     run",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "868B17E9-43C6-50D2-8DE4-5E537D226A30",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "56CA8CF1-7C39-5273-A0B0-A184CB596F52",
+      "content_tixels": "46378EB0-7B39-5020-9724-76052ECD920E",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "D6501139-B561-5116-BE3E-4552C8B082CB",
+      "frame_corner": 1,
+      "frame_size": "17,2",
+      "model_text": "F4501C9A-E1AA-57CF-A063-0023E394B074",
+      "name": "done",
+      "name_edited": true,
+      "object_id": "89CB328A-44E8-5952-8184-E924D657808C",
+      "position_refs": [
+        "D6501139-B561-5116-BE3E-4552C8B082CB",
+        "163585FE-F398-5ECD-B8A8-0478FC7862D6",
+        "641C525F-B9E8-51B6-9511-D2454E05CCD3",
+        "F320C838-62EA-5AD1-ADD6-093400F0138F",
+        "8DC5CFF6-9A76-5324-BBC3-99D18CD1A0AE"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "8C730E70-2899-5D1A-84DF-F0A7F8E1447F",
+      "point": "4,13",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "8DC5CFF6-9A76-5324-BBC3-99D18CD1A0AE",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "border_tixels": "21E083C3-D478-5F0F-BC99-A11DF4BA8524",
+      "content_tixels": "02981CD0-8C95-5983-A9EA-B8A4B5BE7BAC",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "E147F57E-24F9-59EA-8802-1D88A29FEC67",
+      "frame_corner": 1,
+      "frame_size": "51,13",
+      "model_text": "F9793868-B0D7-543B-8298-2125779D9AB6",
+      "name": "details",
+      "name_edited": true,
+      "object_id": "8DEE5FA6-126F-54A4-AA82-C33C91D139A1",
+      "position_refs": [
+        "E147F57E-24F9-59EA-8802-1D88A29FEC67",
+        "A70D5E9C-C641-50F1-8385-A2C24E5FED0B",
+        "27162FA6-8DB4-574E-BC8C-BDA43E2B872D",
+        "0AF27BFC-FB1E-5A9D-BA0E-4B3869421650",
+        "A0FDE7DB-6DBA-598C-A733-9E2B0EE30715"
+      ],
+      "rectangular_border": 4,
+      "shape_type": 1,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "8FE63A15-E375-5EC4-AEEF-CE1BCAD72F94",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "9074B205-007C-50D8-8882-16BB420BFEA5",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "969205C2-E9D0-5B79-AC37-A89681A76A7B",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "1EF1865D-174E-5BD5-87F8-1F223768E462",
+      "content_tixels": "BCF5ADB4-2EDC-564C-AE1A-933F53C64381",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "8C730E70-2899-5D1A-84DF-F0A7F8E1447F",
+      "frame_corner": 1,
+      "frame_size": "17,1",
+      "model_text": "37B1A8FE-53D7-53EB-8404-9B527648E2F0",
+      "name": "elapsed",
+      "name_edited": true,
+      "object_id": "9C02D7B4-ED74-5846-A3F1-66123BB20048",
+      "position_refs": [
+        "8C730E70-2899-5D1A-84DF-F0A7F8E1447F",
+        "6E451C12-AEFA-5091-95DD-A4DE4BD33881",
+        "8FE63A15-E375-5EC4-AEEF-CE1BCAD72F94",
+        "A927677E-6970-532A-93D0-B6D1319C7094",
+        "CDD6EC23-9565-5E20-A5DA-BA91677711D7"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "9D1DBF4F-7589-5EE0-83CB-978CB2C67E46",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A0FDE7DB-6DBA-598C-A733-9E2B0EE30715",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A248A283-5BD6-51BF-9A67-8E655A85B199",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A45D7260-C584-51C1-BCFA-FF9B475206E2",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A70D5E9C-C641-50F1-8385-A2C24E5FED0B",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A7EDBDE7-5E7C-599B-8560-AAF10756D7BA",
+      "position": 0,
+      "text": "  deploy     wait",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A88B9A4C-B02E-508A-B53C-BC35EE5B4B68",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A927677E-6970-532A-93D0-B6D1319C7094",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A9C55CD5-9122-5615-A717-4DE0AD97AE80",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A9D4C6A2-03C6-5B7D-919A-45934DF49C42",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "A9F84927-632F-58B1-B5DF-75D3F65AD2BF",
+      "position": 0,
+      "text": "BUILDS   /   web-client",
+      "type_id": 27
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "AE2748CB-E39D-5DD0-8EB6-E2B4D5F011D9",
+      "position": 0,
+      "text": "$ make package\n\n  01:38    Restored dependency cache\n  01:39    Compiled 124 modules\n  01:41    Created web-client.tar.gz",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "name": "Build monitor",
+      "object_id": "AEAA2EA1-544F-585F-9543-0091F30A26FC",
+      "shape_type": 6,
+      "subshape_refs": [
+        "FB133486-7754-5EDF-BC9D-1B06DA6DBE05",
+        "5216FC21-7C5E-5F43-889A-4B5A54140FF8",
+        "819C9BE3-0989-518C-B6F7-4E01FCB13DA5",
+        "1D917700-BECF-5146-97B2-19ABB2049F06",
+        "0272BA48-3225-5DFC-9F1F-81E69062D214",
+        "2C822D08-5AA6-59CB-9B6E-33CE0D84269B",
+        "6E7ACF56-719F-5F4B-AACE-15710BCBA7A4"
+      ],
+      "type_id": 1
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "B2122043-AC23-558D-A44E-6A90DA31585E",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "B2BA5F40-6FD5-5349-8B49-F566C525EF3D",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "B481B858-3440-55E6-82B2-3F7AA0DA379C",
+      "point": "28,6",
+      "type_id": 11
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "BBE5030F-1CD0-5022-8A63-1B383FFF5652",
+      "position": 0,
+      "text": "[###############-----]  75%    Uploading",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "BCF5ADB4-2EDC-564C-AE1A-933F53C64381",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "C0A704BC-DAA7-5C27-9B76-753728F93EBF",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "C2E0ABF1-705C-5BFE-99F9-48A7B402667C",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "C2FB4087-B700-5B78-B7B9-C242277B5067",
+      "position": 0,
+      "text": "j/k  select     enter  expand     l  view log",
+      "type_id": 27
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "C4494819-D81E-5F2F-A3D9-A1E52714020B",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "CA39FC4C-1B69-54B8-BFFC-779F6ACC2659",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "CA541592-51F5-54F4-BBD2-E2EE436BCF92",
+      "point": "61,1",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "CAF70884-A58F-5408-8782-7AF3253F3836",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "CDD6EC23-9565-5E20-A5DA-BA91677711D7",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "CE73CA27-EAA4-5FC0-B3DE-84B1460F1BCA",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "D23D7D93-F5B8-5BFA-A762-370F84818346",
+      "point": "0,0",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "D2BEDE4A-F7F2-5F2C-8882-27E9861C1F76",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "D3CE992B-9333-533A-843E-0429AE757AB3",
+      "rect_position": 12,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "D6501139-B561-5116-BE3E-4552C8B082CB",
+      "point": "4,6",
+      "type_id": 11
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "02768EED-C34C-5311-A034-62DFA81AB173",
+      "content_tixels": "E5C5BFEE-B411-575E-948A-AFAF49C284EC",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "5D5D9BF6-6BF6-582C-9D96-C6078A71529B",
+      "frame_corner": 1,
+      "frame_size": "40,1",
+      "model_text": "BBE5030F-1CD0-5022-8A63-1B383FFF5652",
+      "name": "progress",
+      "name_edited": true,
+      "object_id": "D6C2E310-34A4-503D-9C53-5A99322B9D12",
+      "position_refs": [
+        "5D5D9BF6-6BF6-582C-9D96-C6078A71529B",
+        "9D1DBF4F-7589-5EE0-83CB-978CB2C67E46",
+        "48691DA6-10CE-5854-B59D-3DCA3E53413A",
+        "357B3A1B-AE03-54CC-9404-F69B27DDC55F",
+        "739ACEC6-9CCB-5179-A30C-7C6FDAF56CC5"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "DB02C671-DE83-505D-8C83-49B5FE5DB35A",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "DD471DFC-3DF5-57E4-8DEB-A9D6E5DCF1A6",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "E147F57E-24F9-59EA-8802-1D88A29FEC67",
+      "point": "25,3",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "E2D84AB7-F77A-5777-A402-DBC732AF1BE5",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "E3CEC8EA-9523-5FB7-96B5-AAE42540C821",
+      "point": "3,1",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "E5C5BFEE-B411-575E-948A-AFAF49C284EC",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "E9084815-92E0-562D-AD72-10742A9E7597",
+      "rect_position": 19,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "EA4C09C1-5B83-5D31-955E-A730AA11A2D9",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "EB6B9DBB-F2B4-58BC-B71E-FC34290541DE",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "EDE518C7-2EB7-5DC7-8028-C993A6C0531D",
+      "rect_position": 15,
+      "type_id": 12
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "F0EEE245-160C-58DA-A4B1-06967EF5B393",
+      "point": "3,17",
+      "type_id": 11
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "F1DD1009-32D5-54F7-9669-B89E494EEFCE",
+      "tixels": {},
+      "type_id": 18
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "F320C838-62EA-5AD1-ADD6-093400F0138F",
+      "rect_position": 16,
+      "type_id": 12
+    },
+    {
+      "alignment": 0,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "F4501C9A-E1AA-57CF-A063-0023E394B074",
+      "position": 0,
+      "text": "  lint         ok\n  unit         ok",
+      "type_id": 27
+    },
+    {
+      "alignment": 1,
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "F9793868-B0D7-543B-8298-2125779D9AB6",
+      "position": 0,
+      "text": "package  /  live output",
+      "type_id": 27
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "DB02C671-DE83-505D-8C83-49B5FE5DB35A",
+      "content_tixels": "A248A283-5BD6-51BF-9A67-8E655A85B199",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "E3CEC8EA-9523-5FB7-96B5-AAE42540C821",
+      "frame_corner": 1,
+      "frame_size": "23,1",
+      "model_text": "A9F84927-632F-58B1-B5DF-75D3F65AD2BF",
+      "name": "brand",
+      "name_edited": true,
+      "object_id": "FB133486-7754-5EDF-BC9D-1B06DA6DBE05",
+      "position_refs": [
+        "E3CEC8EA-9523-5FB7-96B5-AAE42540C821",
+        "FF46E4E9-FD69-5002-A657-E140E54178C8",
+        "81D46409-48FC-5BC9-B693-0355CF500200",
+        "1E7CC570-A79F-5F33-B656-20E563B45E5F",
+        "30D8FE85-ADF9-577E-AF08-BE755B462EE5"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "background_enabled": false,
+      "border_tixels": "A45D7260-C584-51C1-BCFA-FF9B475206E2",
+      "content_tixels": "9074B205-007C-50D8-8882-16BB420BFEA5",
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "frame_anchor_ref": "10C60DD8-D902-5194-ACB8-22D549C7F415",
+      "frame_corner": 1,
+      "frame_size": "17,1",
+      "model_text": "85EC3441-28F0-5FBC-88C5-5F4271782E40",
+      "name": "selected",
+      "name_edited": true,
+      "object_id": "FB180D09-4BB5-58A5-98AD-8F3E9B745DCC",
+      "position_refs": [
+        "10C60DD8-D902-5194-ACB8-22D549C7F415",
+        "1E80774F-EDDC-5846-9881-8D029B9E5F3C",
+        "335E584E-6156-5BB7-95CD-66532161193D",
+        "969205C2-E9D0-5B79-AC37-A89681A76A7B",
+        "6D0DE23B-C5CD-5818-AE01-3BA95827E2FE"
+      ],
+      "rectangular_border_enabled": false,
+      "shape_type": 4,
+      "type_id": 20
+    },
+    {
+      "doc_ref": "19DEAC79-6467-5A38-8556-B922D20BF2FD",
+      "object_id": "FF46E4E9-FD69-5002-A657-E140E54178C8",
+      "rect_position": 12,
+      "type_id": 12
+    }
+  ]
+}

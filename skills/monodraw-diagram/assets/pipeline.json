@@ -1,0 +1,22 @@
+{
+  "id": "pipeline",
+  "name": "Release pipeline",
+  "layout": "manual",
+  "nodes": [
+    {"id": "heading", "kind": "label", "at": [2, 1], "text": "RELEASE PIPELINE   /   main"},
+    {"id": "runner", "kind": "panel", "at": [1, 3], "size": [75, 15], "text": "Continuous integration", "border": "rounded"},
+    {"id": "push", "at": [5, 7], "size": [11, 3], "text": "Push"},
+    {"id": "build", "at": [23, 7], "size": [13, 3], "text": "Build", "border": "heavy"},
+    {"id": "test", "at": [43, 7], "size": [11, 3], "text": "Test"},
+    {"id": "release", "at": [61, 7], "size": [11, 3], "text": "Publish", "border": "double"},
+    {"id": "logs", "at": [40, 13], "size": [17, 3], "text": "Failure log"},
+    {"id": "notify", "at": [61, 13], "size": [11, 3], "text": "Notify"}
+  ],
+  "edges": [
+    {"id": "checkout", "from": "push", "to": "build"},
+    {"id": "verify", "from": "build", "to": "test"},
+    {"id": "pass", "from": "test", "to": "release", "label": "pass"},
+    {"id": "fail", "from": "test.bottom", "to": "logs.top", "label": "fail", "labelOffset": [4, 0]},
+    {"id": "alert", "from": "logs", "to": "notify"}
+  ]
+}

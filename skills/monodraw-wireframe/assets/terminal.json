@@ -1,0 +1,19 @@
+{
+  "id": "job-browser",
+  "name": "Build monitor",
+  "nodes": [
+    {"id": "frame", "kind": "panel", "at": [0, 0], "size": [78, 20], "border": "rounded"},
+    {"id": "brand", "kind": "label", "at": [3, 1], "text": "BUILDS   /   web-client"},
+    {"id": "branch", "kind": "label", "at": [61, 1], "text": "main  ·  #184"},
+    {"id": "runlist", "kind": "panel", "at": [2, 3], "size": [22, 13], "text": "Jobs (4)", "group": "Jobs"},
+    {"id": "done", "kind": "label", "at": [4, 6], "text": "  lint         ok\n  unit         ok", "group": "Jobs"},
+    {"id": "selected", "kind": "label", "at": [4, 8], "text": "> package     run", "group": "Jobs", "color": "#197B68"},
+    {"id": "next", "kind": "label", "at": [4, 9], "text": "  deploy     wait", "group": "Jobs"},
+    {"id": "elapsed", "kind": "label", "at": [4, 13], "text": "elapsed     01:42", "group": "Jobs"},
+    {"id": "details", "kind": "panel", "at": [25, 3], "size": [51, 13], "text": "package  /  live output", "group": "Job detail"},
+    {"id": "log", "kind": "label", "at": [28, 6], "text": "$ make package\n\n  01:38    Restored dependency cache\n  01:39    Compiled 124 modules\n  01:41    Created web-client.tar.gz", "group": "Job detail"},
+    {"id": "progress", "kind": "label", "at": [28, 13], "text": "[###############-----]  75%    Uploading", "group": "Job detail"},
+    {"id": "help", "kind": "label", "at": [3, 17], "text": "j/k  select     enter  expand     l  view log"},
+    {"id": "exit", "kind": "label", "at": [68, 17], "text": "q  quit"}
+  ]
+}

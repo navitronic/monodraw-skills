@@ -1,0 +1,17 @@
+{
+  "id": "cache-lookup",
+  "name": "Cache lookup",
+  "nodes": [
+    {"id": "request", "kind": "ellipse", "at": [2, 5], "size": [19, 5], "text": "Request"},
+    {"id": "hit", "kind": "diamond", "at": [29, 3], "size": [9, 9], "text": "Hit?"},
+    {"id": "reply", "at": [49, 6], "size": [17, 3], "text": "Serve cached", "border": "rounded"},
+    {"id": "origin", "at": [25, 17], "size": [17, 3], "text": "Fetch origin"},
+    {"id": "store", "at": [49, 17], "size": [17, 3], "text": "Cache + serve", "border": "rounded"}
+  ],
+  "edges": [
+    {"id": "read", "from": "request.right", "to": "hit.left"},
+    {"id": "yes", "from": "hit.right", "to": "reply.left", "label": "yes"},
+    {"id": "no", "from": "hit.bottom", "to": "origin.top", "label": "no", "labelOffset": [3, 0]},
+    {"id": "write", "from": "origin.right", "to": "store.left"}
+  ]
+}

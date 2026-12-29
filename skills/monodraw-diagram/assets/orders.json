@@ -1,0 +1,15 @@
+{
+  "id": "order-model",
+  "name": "Order fulfilment",
+  "layout": "right",
+  "gap": [12, 5],
+  "nodes": [
+    {"id": "customer", "text": "CUSTOMER\n\nPK id\n   email", "size": [17, 7], "align": "left"},
+    {"id": "order", "text": "ORDER\n\nPK id\nFK customer_id\n   placed_at", "size": [19, 7], "align": "left", "border": "heavy"},
+    {"id": "line", "text": "ORDER LINE\n\nPK id\nFK order_id\n   quantity", "size": [17, 7], "align": "left"}
+  ],
+  "edges": [
+    {"id": "places", "from": "customer", "to": "order", "start": "exactly-one", "end": "zero-or-many", "label": "places"},
+    {"id": "includes", "from": "order", "to": "line", "start": "exactly-one", "end": "one-or-many", "label": "includes"}
+  ]
+}
