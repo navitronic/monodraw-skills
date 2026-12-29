@@ -1,0 +1,3 @@
+*.monojson text eol=lf linguist-language=JSON
+*.monopic binary
+examples/*.monojson linguist-generated=true
