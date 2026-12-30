@@ -1,11 +1,11 @@
 ---
 name: monodraw-wireframe
-description: Design editable Monodraw wireframes for a terminal UI, web or desktop screen, dialog, reusable component library or state board. Use when the result should be a .monojson or .monopic mock-up with separately movable controls.
+description: Design editable Monodraw wireframes for terminal UIs, web and desktop screens, dialogs and component libraries. Use for .monojson or .monopic mock-ups with independently movable controls.
 ---
 
 # Lay out a screen or component board
 
-Resolve paths from this SKILL.md. Use [the plan reference](../monodraw-document/references/plan.md), [capabilities](../monodraw-document/references/capabilities.md) and [a working terminal plan](assets/terminal.json). Set `MONO` to the absolute path of `../monodraw-document/scripts/mono.py`. Run `python3 "$MONO" doctor`. Save new files in the user's workspace.
+Use Python 3.9 or later. Resolve `scripts/mono.py` relative to this SKILL.md, set `MONO` to its absolute path and run `python3 "$MONO" doctor`. Read the [plan reference](references/plan.md), [Monodraw capabilities](references/capabilities.md) and [terminal example](assets/terminal.json). Write the new plan as `screen.json` in the user's workspace.
 
 1. Record the target columns and rows, key action, focus state and information visible without scrolling. Use a plausible compact desktop size when none is given. Use manual character coordinates. For a W × H screen start with a blank `panel` at `[0,0]` of `size: [W,H]`. Keep all nodes inside it.
 2. Reserve the border and one gutter cell on each side. For a titled panel reserve the first interior row too. Align rows and controls to a few shared coordinates. Use one consistent marker for selection. Show realistic values including a long label and secondary detail.

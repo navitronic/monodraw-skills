@@ -53,7 +53,8 @@ The reviewed vendor materials included no persistence schema. Community descript
 - Parsed all 42 samples, checked known links, encoded each as binary v5 and decoded again. All 42 recovered the same JSON values. This comparison ignores original whitespace, key order and binary bytes.
 - Generated four original examples. Checked their graphs and validated each against the community Draft 2020-12 schema. A strict schema applied indiscriminately to editor saves would reject sparse records.
 - Independent agents exercised the skills on a branching checkout flow, a 64 × 16 podcast player and a targeted edit. The edit changed exactly one text record.
-- Linux testing cannot establish successful opening, glyph layout or dragging in the Mac app. The actual OpenCode and Pi applications were unavailable. The repository includes local installation tests and a Mac check.
+- On 30 December 2026, [Vercel’s skills CLI](https://github.com/vercel-labs/skills) 1.13.1 installed the collection in a clean project. OpenCode 1.19.6 and Pi 1.12.0 both discovered all four skills. The installation tests also run each skill's Python tool in isolation.
+- Linux testing cannot establish successful opening, glyph layout or dragging in the Mac app. Use the Mac acceptance check below.
 
 ### Mac acceptance check
 

@@ -1,3 +1,11 @@
 *.monojson text eol=lf linguist-language=JSON
 *.monopic binary
 examples/*.monojson linguist-generated=true
+
+# Distributed copies are maintained by tools/sync_skills.py.
+skills/monodraw-diagram/scripts/*.py linguist-generated=true
+skills/monodraw-wireframe/scripts/*.py linguist-generated=true
+skills/monodraw-edit/scripts/*.py linguist-generated=true
+skills/monodraw-diagram/references/*.md linguist-generated=true
+skills/monodraw-wireframe/references/*.md linguist-generated=true
+skills/monodraw-edit/references/*.md linguist-generated=true

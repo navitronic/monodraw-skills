@@ -1,0 +1,15 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Diagrams and wireframes",
+      "description": "Turn a process, schema or interface sketch into an editable Monodraw canvas.",
+      "skills": ["monodraw-diagram", "monodraw-wireframe"]
+    },
+    {
+      "title": "Document tools",
+      "description": "Create, inspect, edit and convert Monodraw files.",
+      "skills": ["monodraw-document", "monodraw-edit"]
+    }
+  ]
+}

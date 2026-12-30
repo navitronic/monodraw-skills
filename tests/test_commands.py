@@ -88,8 +88,8 @@ class Commands(unittest.TestCase):
             self.invoke("--project", self.work, command=command)
         target = self.work / ".agents/skills"
         self.assertEqual(len(list(target.glob("*/SKILL.md"))), 4)
-        sibling = target / "monodraw-diagram/../monodraw-document/scripts/mono.py"
-        self.invoke("check", EXAMPLE, command=sibling)
+        for directory in target.iterdir():
+            self.invoke("check", EXAMPLE, command=directory / "scripts/mono.py")
         self.invoke("--project", self.work, "--remove", command=command)
         self.assertEqual(list(target.iterdir()), [])
 
@@ -108,9 +108,23 @@ class Commands(unittest.TestCase):
             self.assertRegex(meta, r"^name: " + re.escape(skill.parent.name) + r"\n")
             self.assertRegex(meta, r"\ndescription: [^\n]{20,1024}\n$")
             self.assertRegex(skill.parent.name, r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+            self.assertNotIn("../", text)
+            self.assertIn("scripts/mono.py", text)
+            self.assertTrue((skill.parent / "scripts/mono.py").is_file())
             for link in re.findall(r"\]\(([^)]+)\)", text):
-                self.assertTrue((skill.parent / link).is_file(), link)
+                path = (skill.parent / link).resolve()
+                self.assertTrue(path.is_relative_to(skill.parent) and path.is_file(), link)
         self.assertEqual(json.loads((ROOT / "package.json").read_text())["pi"]["skills"], ["./skills"])
+
+    def test_catalog_lists_every_skill_once(self):
+        catalog = json.loads((ROOT / "skills.sh.json").read_text(encoding="utf-8"))
+        entries = [slug for section in catalog["groupings"] for slug in section["skills"]]
+        folders = [skill.parent.name for skill in (ROOT / "skills").glob("*/SKILL.md")]
+        self.assertCountEqual(entries, folders)
+        self.assertFalse(catalog.get("hidden"))
+
+    def test_standalone_resources_match_source(self):
+        self.invoke(command=ROOT / "tools/sync_skills.py")
 
     def test_checked_in_outputs(self):
         self.invoke(command=ROOT / "tools/examples.py")

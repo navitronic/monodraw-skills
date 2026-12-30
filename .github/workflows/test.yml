@@ -24,3 +24,22 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python3 -m unittest discover -s tests -v
+
+  skills-cli:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Validate the Agent Skills format
+        run: |
+          python3 -m pip install skills-ref==0.1.1
+          for skill in skills/*; do agentskills validate "$skill"; done
+      - name: Test independent and combined installs for OpenCode and Pi
+        run: npx --yes --package=skills@1.13.1 -- python3 tools/test_skills_cli.py
