@@ -22,11 +22,11 @@ npx skills add navitronic/monodraw-skills --skill '*' -a opencode pi -y
 
 [OpenCode](https://opencode.ai/docs/skills/) and [Pi](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/skills.md) discover the shared `.agents/skills` directory. Start a new session in the project and try a request below. In Pi you can also invoke `/skill:monodraw-diagram` directly.
 
-| Task | Command |
-| --- | --- |
-| Preview available skills | `npx skills add navitronic/monodraw-skills --list` |
+| Task                           | Command                                                                                |
+| ------------------------------ | -------------------------------------------------------------------------------------- |
+| Preview available skills       | `npx skills add navitronic/monodraw-skills --list`                                     |
 | Install only the diagram skill | `npx skills add navitronic/monodraw-skills --skill monodraw-diagram -a opencode pi -y` |
-| Check project installs | `npx skills list -a opencode pi` |
+| Check project installs         | `npx skills list -a opencode pi`                                                       |
 
 <details>
 <summary>Alternative installation from a local checkout</summary>
@@ -39,12 +39,12 @@ For Pi alone, you can use `pi install ./monodraw-skills` from the parent of the 
 
 ## Try a request
 
-| Skill | Example |
-| --- | --- |
-| [monodraw-document](skills/monodraw-document/SKILL.md) | “Turn this sketch into a Monodraw file. Keep the labels editable and include a binary copy.” |
-| [monodraw-diagram](skills/monodraw-diagram/SKILL.md) | “Diagram the deployment jobs in this repository as a Monodraw flowchart. Show manual gates, label failure paths and attach every connector.” |
-| [monodraw-wireframe](skills/monodraw-wireframe/SKILL.md) | “Mock up a job browser in an 80 × 24 terminal. Keep the list, logs and controls separately editable in Monodraw.” |
-| [monodraw-edit](skills/monodraw-edit/SKILL.md) | “In pipeline.monojson change the visible Failure log label to Job report. Keep the shape names, positions and links, and save a new copy.” |
+| Skill                                                    | Example                                                                                                                                      |
+| -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| [monodraw-document](skills/monodraw-document/SKILL.md)   | “Turn this sketch into a Monodraw file. Keep the labels editable and include a binary copy.”                                                 |
+| [monodraw-diagram](skills/monodraw-diagram/SKILL.md)     | “Diagram the deployment jobs in this repository as a Monodraw flowchart. Show manual gates, label failure paths and attach every connector.” |
+| [monodraw-wireframe](skills/monodraw-wireframe/SKILL.md) | “Mock up a job browser in an 80 × 24 terminal. Keep the list, logs and controls separately editable in Monodraw.”                            |
+| [monodraw-edit](skills/monodraw-edit/SKILL.md)           | “In pipeline.monojson change the visible Failure log label to Job report. Keep the shape names, positions and links, and save a new copy.”   |
 
 ## Examples
 
@@ -70,14 +70,14 @@ For Pi alone, you can use `pi install ./monodraw-skills` from the parent of the 
 ╰─────────────────────────────────────────────────────────────────────────╯
 ```
 
-*Local grid preview of the pipeline plan. Native layout and attachment behaviour still need a Mac review.*
+_Local grid preview of the pipeline plan. Native layout and attachment behaviour still need a Mac review._
 
-| Source plan | Editable document | Grid preview |
-| --- | --- | --- |
+| Source plan                                                                       | Editable document                               | Grid preview                          |
+| --------------------------------------------------------------------------------- | ----------------------------------------------- | ------------------------------------- |
 | [Branching flow with pinned labels](skills/monodraw-diagram/assets/pipeline.json) | [pipeline.monojson](examples/pipeline.monojson) | [pipeline.txt](examples/pipeline.txt) |
 | [Terminal with two grouped panes](skills/monodraw-wireframe/assets/terminal.json) | [terminal.monojson](examples/terminal.monojson) | [terminal.txt](examples/terminal.txt) |
-| [Decision and ellipse](skills/monodraw-diagram/assets/decision.json) | [decision.monojson](examples/decision.monojson) | [decision.txt](examples/decision.txt) |
-| [Order model with Crow’s Foot ends](skills/monodraw-diagram/assets/orders.json) | [orders.monojson](examples/orders.monojson) | [orders.txt](examples/orders.txt) |
+| [Decision and ellipse](skills/monodraw-diagram/assets/decision.json)              | [decision.monojson](examples/decision.monojson) | [decision.txt](examples/decision.txt) |
+| [Order model with Crow’s Foot ends](skills/monodraw-diagram/assets/orders.json)   | [orders.monojson](examples/orders.monojson)     | [orders.txt](examples/orders.txt)     |
 
 ## Run the tool directly
 
@@ -136,5 +136,17 @@ npx --yes --package=skills@1.13.1 -- python3 tools/test_skills_cli.py
 ```
 
 The [research report](docs/Monodraw-research.md) lists all 42 public sample revisions, the observed fields, community resources and remaining verification steps. The Python unit tests run offline and exercise both containers, the installer, error paths and command-line workflows. The automated test suite uses a stand-in to test renderer arguments. Native acceptance is a separate step.
+
+## Test the skills with OpenCode prompts
+
+Run the sample prompts in [tests/prompts.json](tests/prompts.json) through OpenCode. Each case runs in a fresh workspace with the skills linked into `.agents/skills`, and writes the resulting `.monojson`, a PNG thumbnail (via macOS Quick Look), a plain-text preview when the Monodraw CLI is available, the raw transcript and a summary report under `build/prompt-tests/`.
+
+```sh
+python3 tools/prompt_tests.py --list
+python3 tools/prompt_tests.py --only family-tree
+python3 tools/prompt_tests.py --model provider/model --jobs 2
+```
+
+Each case names a skill, a prompt and the expected `.monojson` filename. Add cases to the same JSON file or pass another list with `--prompts`.
 
 This independent project has no affiliation with Helftone.

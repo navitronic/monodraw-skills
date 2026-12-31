@@ -1,0 +1,39 @@
+[
+  {
+    "id": "family-tree",
+    "skill": "monodraw-diagram",
+    "output": "family-tree.monojson",
+    "prompt": "Create a Monodraw diagram of a family tree for three generations: Arthur and Beatrice have two children, Clara and David. Clara is married to Evan and they have one child, Fiona. David has two children, George and Hana. Label the generations and make the relationships clear with attached connectors."
+  },
+  {
+    "id": "deploy-pipeline",
+    "skill": "monodraw-diagram",
+    "output": "deployment.monojson",
+    "prompt": "Diagram this deployment process as a Monodraw flowchart: a push triggers build, then tests. Failed tests go to a failure log and then notify the team. Passing tests go to a manual approval gate, then publish, then smoke checks. Failed smoke checks trigger rollback. Label every branch with its condition."
+  },
+  {
+    "id": "library-er",
+    "skill": "monodraw-diagram",
+    "output": "library.monojson",
+    "prompt": "Create an entity relationship diagram in Monodraw for a small library: Author writes Book, Publisher publishes Book, Member borrows Book. Include key fields and cardinalities."
+  },
+  {
+    "id": "job-browser-wireframe",
+    "skill": "monodraw-wireframe",
+    "output": "job-browser.monojson",
+    "prompt": "Mock up a terminal job browser in 80x24: a header 'JOBS / main', a left pane listing three jobs (Build, Test, Deploy) with Build selected, a right pane showing logs for the selected job, and a footer with controls. Keep the main regions grouped and separately editable."
+  },
+  {
+    "id": "document-from-notes",
+    "skill": "monodraw-document",
+    "output": "onboarding.monojson",
+    "prompt": "Turn these notes into a Monodraw document with a titled panel, a short numbered list of steps, and a caption: 'New starter setup: 1. Get laptop 2. Create accounts 3. Meet the team 4. Read the handbook'. Keep labels editable."
+  },
+  {
+    "id": "edit-pipeline",
+    "skill": "monodraw-edit",
+    "input": "examples/pipeline.monojson",
+    "output": "pipeline-edited.monojson",
+    "prompt": "In pipeline.monojson, change the visible label 'Failure log' to 'Job report' and change the 'Notify' label to 'Page on-call'. Keep the shape names, positions and links, and save the result as a new Monodraw document."
+  }
+]
